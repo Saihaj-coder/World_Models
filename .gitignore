@@ -10,6 +10,8 @@ venv/
 
 # Generated or downloaded by the notebooks
 plot_*.png
+fig_*.png
+figures/
 *.pt
 *.gif
 *.npz
