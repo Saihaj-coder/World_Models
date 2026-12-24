@@ -16,6 +16,14 @@ figures/
 *.gif
 *.npz
 
+# Published I-JEPA logs, dumps, and regenerated figures
+!implementations/05-ijepa/results/
+!implementations/05-ijepa/results/**
+!implementations/05-ijepa/figs/
+!implementations/05-ijepa/figs/**
+!implementations/05-ijepa/figs_motivation/
+!implementations/05-ijepa/figs_motivation/**
+
 # OS / editor
 .DS_Store
 Thumbs.db
